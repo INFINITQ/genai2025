@@ -1,0 +1,1 @@
+This is a sample requirements file in which, python libraries will be stored.
