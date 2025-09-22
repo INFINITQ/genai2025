@@ -5,7 +5,7 @@ import { getStorage } from "firebase/storage";
 import { getFunctions } from "firebase/functions";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyDHSAsazyZemTgW4NtE_ozKjSxadPwv1Uk",
+  apiKey: "secret",
   authDomain: "legisafe.firebaseapp.com",
   projectId: "legisafe",
   storageBucket: "legisafe.firebasestorage.app",
